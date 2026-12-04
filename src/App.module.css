@@ -1,0 +1,77 @@
+.buttonEl {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-top: 12px;
+}
+
+.container {
+  max-width: 800px;
+  align-items: center;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 4px 3px 4px 2px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.container h1 {
+  font-size: 35px;
+}
+
+.buttonEl button {
+  padding: 10px 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+  background-color: gray;
+  color: white;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 8px;
+  border: none;
+}
+
+.display {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: #222;
+  padding: 20px;
+  min-height: 100px;
+  border-radius: 10px;
+}
+
+.display input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  text-align: right;
+  font-size: 24px;
+}
+
+.display p {
+  color: white;
+  font-size: 32px;
+  margin: 10px 0 0;
+}
+
+.buttonEl .equalButton {
+  background-color: #e36414;
+  border: none;
+}
+
+.buttonEl .clearButton {
+  background-color: #e36414;
+  border: none;
+}
+
+.buttonEl .deleteButton {
+  background-color: #e36414;
+  border: none;
+}
